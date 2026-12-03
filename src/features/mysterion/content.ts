@@ -66,8 +66,8 @@ export const topics: readonly Topic[] = [
       },
       {
         kind: "model",
-        title: "A candidate state can fit both memory and constraints",
-        text: "Imagine scoring a candidate by how far it departs from recorded history and how well it satisfies the stated constraints on possible next steps. A small combined discrepancy means a better fit to those inputs. Evaluating possible successors does not require knowing actual future events. Calling this process an attractor would require a defined update rule and evidence that nearby states converge.",
+        title: "Green Now and White Now answer different questions",
+        text: "Green Now measures how far apart the memory and possible-successor summaries are, using a shared scale. White Now marks zero discrepancy across the five symbolic channels. Neither condition supplies evidence about future events. An attractor would require a defined update rule and evidence that nearby states converge; this static comparison does not establish one.",
       },
       {
         kind: "hypothesis",

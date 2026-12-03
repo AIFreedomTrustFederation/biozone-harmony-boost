@@ -6,6 +6,7 @@ import Navbar from "@/components/Navbar";
 import { topics } from "@/features/mysterion/content";
 import { mysterionPath, MYSTERION_SLUGS } from "@/features/mysterion/routes";
 import { SpectralResonance, ToroidalGeometry } from "@/features/mysterion/visuals";
+import { RelationalKnowledge } from "@/features/mysterion/visuals/RelationalKnowledge";
 import NotFound from "./NotFound";
 
 const evidence = {
@@ -117,7 +118,13 @@ export default function Mysterion() {
                   </section>
                 ))}
               </div>
+              {topic.slug === "eternal-now" && <RelationalKnowledge />}
               {topic.slug === "living-spectrum" && <SpectralResonance />}
+              {["living-spectrum", "tree-of-emergence", "proof-of-resurrection"].includes(topic.slug) && (
+                <Link to={mysterionPath("eternal-now")} className={`inline-flex min-h-11 items-center gap-2 rounded-md bg-forest-800 px-4 py-2 text-sm font-semibold text-white hover:bg-forest-900 ${focus}`}>
+                  Try the connected Eternal Now model <ArrowRight aria-hidden="true" className="size-4 shrink-0" />
+                </Link>
+              )}
               {topic.slug === "tree-of-emergence" && <ToroidalGeometry />}
               <aside aria-labelledby="mysterion-reflection" className="rounded-2xl border border-forest-200 bg-forest-50 p-5 sm:p-7">
                 <h2 id="mysterion-reflection" className="flex items-center gap-2 text-lg font-semibold text-forest-900">

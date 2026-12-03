@@ -20,3 +20,13 @@ npm run preview -- --host 127.0.0.1
 ```
 
 With the Pages build, start at `/biozone-harmony-boost/`, then open Living Knowledge. Verify that each lesson opens using its own URL on reload, both model controls work with the keyboard, and unrelated existing links still work. For a root-hosted preview, build without `GITHUB_PAGES=true` and open `/mysterion`. GitHub Actions Local QA exercises lint, typecheck, tests, and the Pages build on pull requests; a pull request does not run the current Pages deployment workflow.
+
+## Connected Eternal Now lab
+
+The Eternal Now lesson brings the two kinds of Now, the symbolic color lattice, and the phase rule together. Its Tree of Emergence places the toroidal return around the trunk rather than in a separate illustration. Controls and presets are evaluated locally, without network calls, persistence, wallets, validator simulation, or automatic movement.
+
+- **Green Now:** absolute distance between two toy projection summaries on the same normalized scale. A zero gap only means these summaries agree.
+- **White Now:** the ideal of zero mismatch across five positively weighted symbolic channels. The UI uses equal weights for the weighted root mean square and maps its complement to coherence.
+- **Proof-of-Resurrection:** the educational criterion requires circular phase distance and spectral error to be at or below their separate thresholds. A zero spectral error can fail phase; a nonzero error can pass both. Neither criterion demonstrates consensus, authorization, or safety.
+
+The examples intentionally separate local balance, zero model error, and eligibility. No dynamics or convergence proof is implied. Cross-links lead to the combined lab while the existing isolated oscillator and torus demos remain available.
