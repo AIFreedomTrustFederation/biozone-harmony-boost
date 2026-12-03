@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { NavigationMenu, NavigationMenuContent, NavigationMenuItem, NavigationMenuLink, NavigationMenuList, NavigationMenuTrigger } from "@/components/ui/navigation-menu";
 import { Leaf, ExternalLink } from "lucide-react";
 import { Link } from "react-router-dom";
+import { MYSTERION_ROOT } from "@/features/mysterion/routes";
 
 const Navbar = () => {
   const flightPaperUrl = "https://aifreedomtrustfederation.github.io/AI-Freedom-Trust/docs/aetherion-flight-paper-post-quantum-sovereign-network.md";
@@ -10,7 +11,7 @@ const Navbar = () => {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex min-h-16 items-center gap-4 py-2">
+      <div className="container flex min-h-16 flex-wrap items-center gap-x-4 gap-y-0 py-2 lg:flex-nowrap">
         <div className="mr-4 flex shrink-0 items-center gap-2">
           <Link to="/" className="flex items-center gap-2">
             <Leaf className="h-6 w-6 text-forest-600" />
@@ -69,6 +70,12 @@ const Navbar = () => {
                       <p className="line-clamp-2 text-sm leading-snug text-muted-foreground">
                         Research-oriented API shapes, not a deployed production API
                       </p>
+                    </Link>
+                  </NavigationMenuLink>
+                  <NavigationMenuLink asChild>
+                    <Link to={MYSTERION_ROOT} className="block space-y-1 rounded-md p-3 hover:bg-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest-700">
+                      <div className="text-sm font-medium">Mysterion: Living Knowledge</div>
+                      <p className="text-sm leading-snug text-muted-foreground">Explore time, resonance, geometry, and renewal.</p>
                     </Link>
                   </NavigationMenuLink>
                 </div>
@@ -146,6 +153,11 @@ const Navbar = () => {
             </a>
           </Button>
         </div>
+        <nav aria-label="Living Knowledge" className="w-full lg:hidden">
+          <Link to={MYSTERION_ROOT} className="inline-flex min-h-11 items-center rounded text-sm font-medium text-forest-800 underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest-700">
+            Mysterion: Living Knowledge
+          </Link>
+        </nav>
       </div>
     </header>
   );
