@@ -4,11 +4,11 @@ import { fullTurnSamples, projectTorusPoint, torusPoint } from "./model";
 import { assessCandidate, type Candidate, type Spectrum } from "./relational-model";
 
 const channels = [
-  { label: "Black · foundation", color: "#94a3b8" },
-  { label: "Red · memory", color: "#fb7185" },
-  { label: "Green · Biozoe", color: "#4ade80" },
-  { label: "Blue · relation", color: "#60a5fa" },
-  { label: "Violet · potential", color: "#c4b5fd" },
+  { label: "Black · entropic discrepancy", color: "#94a3b8" },
+  { label: "Red · retrodictive discrepancy", color: "#fb7185" },
+  { label: "Green · Biozoe ecological alignment error", color: "#4ade80" },
+  { label: "Blue · predictive discrepancy", color: "#60a5fa" },
+  { label: "Violet · quantum-edge uncertainty", color: "#c4b5fd" },
 ] as const;
 
 const initial: Candidate = {
@@ -130,7 +130,7 @@ export function RelationalKnowledge() {
           <legend className="px-2 font-semibold text-white">Five symbolic channels</legend>
           {channels.map(({ label, color }, index) => (
             <div key={label} className="border-l-2 pl-2" style={{ borderColor: color }}>
-              <LabSlider label={`${label} mismatch`} value={Math.round(candidate.errors[index] * 100)} display={pct(candidate.errors[index])} min={0} max={100} onChange={(value) => updateError(index, value)} />
+              <LabSlider label={label} value={Math.round(candidate.errors[index] * 100)} display={pct(candidate.errors[index])} min={0} max={100} onChange={(value) => updateError(index, value)} />
             </div>
           ))}
         </fieldset>
@@ -152,7 +152,13 @@ export function RelationalKnowledge() {
 
       <details className={panel}>
         <summary className="min-h-11 cursor-pointer rounded py-2 font-semibold text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-300">How the model calculates its result</summary>
-        <p className="text-sm leading-relaxed text-slate-300">The Green Now gap is the absolute difference between two summaries on the same scale. Spectral error is the root mean square of five equally weighted mismatches; coherence is one minus that error. Phase is circular: 360° and 0° are the same position. Eligibility requires both errors to be at or below their respective thresholds. Green balance is reported separately.</p>
+        <p className="text-sm leading-relaxed text-slate-300">The five channel inputs are assigned teaching values, not measurements of entropy, ecology, prediction, or quantum uncertainty. Each is bounded from 0 to 1. All five weights here are equal.</p>
+        <dl className="space-y-3 text-sm leading-relaxed text-slate-300">
+          <div><dt className="font-semibold text-white">Green Now gap</dt><dd><code className="break-words text-emerald-200">Γ = |U⁻ − U⁺|</code>, the absolute distance between two summaries on one scale.</dd></div>
+          <div><dt className="font-semibold text-white">Resonance error and coherence</dt><dd><code className="break-words text-emerald-200">R = √[(eK² + eR² + eG² + eB² + eV²) / 5]; C = 1 − R</code>. White Now is the zero-error case, R = 0.</dd></div>
+          <div><dt className="font-semibold text-white">Circular phase distance</dt><dd><code className="break-words text-emerald-200">ΛN = &#123;360° × k/N : k = 0, …, N − 1&#125;</code>. For each anchor λ, wrap φ − λ into [−180°, 180°]; δ is the smallest absolute wrapped difference.</dd></div>
+          <div><dt className="font-semibold text-white">Eligibility</dt><dd><code className="break-words text-emerald-200">δ ≤ η and R ≤ ε</code>. Phase tolerance η is in degrees; spectral threshold ε is a normalized proportion. Green balance is reported separately.</dd></div>
+        </dl>
         <p className="text-sm leading-relaxed text-slate-300">The successor estimate represents a possible next state, not information from the future. Nothing here measures an ecological outcome, proves consensus or safety, or authorizes a wallet, validator, or monetary action.</p>
       </details>
     </section>

@@ -30,3 +30,5 @@ The Eternal Now lesson brings the two kinds of Now, the symbolic color lattice, 
 - **Proof-of-Resurrection:** the educational criterion requires circular phase distance and spectral error to be at or below their separate thresholds. A zero spectral error can fail phase; a nonzero error can pass both. Neither criterion demonstrates consensus, authorization, or safety.
 
 The examples intentionally separate local balance, zero model error, and eligibility. No dynamics or convergence proof is implied. Cross-links lead to the combined lab while the existing isolated oscillator and torus demos remain available.
+
+The [versioned bibliography](mysterion-bibliography-v1.md) distinguishes Federation research provenance from external scientific sources. The original five channel names are retained; they are not operational measurements in this lab.

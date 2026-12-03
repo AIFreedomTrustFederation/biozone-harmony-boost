@@ -63,3 +63,15 @@ test("malformed or unbounded quantities are rejected", () => {
   assert.throws(() => nearestPhaseAnchor(Infinity, 8), RangeError);
   assert.throws(() => assessCandidate({ ...candidate, memory: -1 }), RangeError);
 });
+
+test("unit-domain boundaries are exact and increasing any positive-weight channel never improves coherence", () => {
+  assert.equal(spectralRms([0, 0, 0, 0, 0]), 0);
+  assert.equal(spectralRms([1, 1, 1, 1, 1]), 1);
+  for (let channel = 0; channel < 5; channel++) {
+    const low = [.25, .25, .25, .25, .25];
+    const high = [...low];
+    high[channel] = .75;
+    assert.ok(spectralRms(high) > spectralRms(low));
+    assert.deepEqual(assessCandidate({ ...candidate, errors: high }), assessCandidate({ ...candidate, errors: high }));
+  }
+});

@@ -8,6 +8,7 @@ import { mysterionPath, MYSTERION_SLUGS } from "@/features/mysterion/routes";
 import { SpectralResonance, ToroidalGeometry } from "@/features/mysterion/visuals";
 import { RelationalKnowledge } from "@/features/mysterion/visuals/RelationalKnowledge";
 import NotFound from "./NotFound";
+import bibliographyUrl from "../../docs/mysterion-bibliography-v1.md?url";
 
 const evidence = {
   science: { label: "Established scientific findings", style: "bg-emerald-100 text-emerald-950" },
@@ -152,6 +153,20 @@ export default function Mysterion() {
                 <TopicLinks />
               </section>
             </>
+          )}
+          {(!topic || topic.slug === "timelessness" || topic.slug === "eternal-now") && (
+            <section aria-labelledby="mysterion-provenance" className="rounded-2xl border border-slate-200 p-5 sm:p-6">
+              <h2 id="mysterion-provenance" className="font-display text-xl font-semibold text-forest-900">Research roots and reading</h2>
+              <p className="mt-2 text-sm leading-6 text-slate-700">
+                This curriculum draws on the Federation’s Mysterion working manuscript <cite>Timelessness: The Emergent and Relational Nature of Time</cite> and related Eternal Now research. The manuscript is a research draft, not a peer-reviewed source. The public sources below give context; they do not validate the Federation’s hypotheses.
+              </p>
+              <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm text-forest-800 underline underline-offset-4">
+                <li><a href="https://aifreedomtrust.com/tree/" className={focus}>Federation Tree of Emergence</a></li>
+                <li><a href="https://lamport.azurewebsites.net/pubs/time-clocks.pdf" className={focus}>Lamport on causal ordering</a></li>
+                <li><a href="https://arxiv.org/abs/quant-ph/9609002" className={focus}>Rovelli on relational quantum mechanics</a></li>
+                <li><a href={bibliographyUrl} download="mysterion-bibliography-v1.md" className={focus}>Download versioned source notes</a></li>
+              </ul>
+            </section>
           )}
           <p className="border-t border-slate-200 pt-5 text-sm leading-6 text-slate-700">
             Living Knowledge is an educational space of the AI Freedom Trust Federation. It does not operate a wallet, issue tokens, change monetary policy, or confer validator authority.

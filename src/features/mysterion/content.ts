@@ -98,7 +98,7 @@ export const topics: readonly Topic[] = [
       {
         kind: "model",
         title: "A color per channel",
-        text: "Represent a candidate by several normalized discrepancies, one per channel. Relative magnitudes show which constraints the candidate misses; the total depends on how discrepancies are combined and weighted. In the Federation palette, black, red, green, blue, and violet are symbolic roles, with white indicating the chosen ideal of convergence. White is not a single optical wavelength or a physical singularity.",
+        text: "The original Mysterion channels are black for entropic discrepancy, red for retrodictive discrepancy, green for Biozoe ecological alignment error, blue for predictive discrepancy, and violet for quantum-edge uncertainty. Here their values are assigned on a 0-to-1 scale, not measured. The equal-weight root mean square R combines them; coherence is C = 1 − R. White signals R = 0 in this model, not a wavelength or physical singularity. The oscillator demonstration below answers a different question about physical resonance.",
       },
       {
         kind: "hypothesis",
@@ -161,7 +161,7 @@ export const topics: readonly Topic[] = [
       {
         kind: "model",
         title: "Two checks in a toy eligibility model",
-        text: "Place a candidate on a circular phase dial and measure its shortest angular distance to the nearest reference mark. Test the distance against a tolerance, then separately test the candidate’s discrepancy score against a threshold. Passing both means the candidate fits this toy model. No mathematical proof of safety, finality, agreement, or authorized recovery follows from a pass.",
+        text: "Define N anchors at 360° × k/N, for k = 0 through N − 1. Find δ, the smallest absolute angular difference to an anchor after wrapping each difference into [−180°, 180°]. With phase tolerance η and spectral RMS error R, a candidate is eligible only when δ ≤ η and R ≤ ε, where ε is the spectral limit. Eligibility is a toy-model result, not proof of safety, finality, agreement, or authorized recovery.",
       },
       {
         kind: "hypothesis",
