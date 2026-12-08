@@ -1,0 +1,27 @@
+{
+  "profile": "circleunchain.math.educational.v0.1",
+  "notation": "Degrees for phase; unit interval for mismatch channels and projections.",
+  "numericAbsoluteTolerance": 1e-12,
+  "vectors": [
+    {
+      "id": "white-is-not-phase-eligibility",
+      "input": {"errors":[0,0,0,0,0],"memory":0.25,"potential":0.75,"phase":20,"anchors":8,"phaseTolerance":5,"resonanceLimit":0.1},
+      "expected": {"gap":0.5,"resonanceError":0,"coherence":1,"anchor":{"angle":0,"distance":20},"whiteNow":true,"phaseAligned":false,"spectrumAligned":true,"eligible":false}
+    },
+    {
+      "id": "green-is-not-white",
+      "input": {"errors":[0.6,0.6,0.6,0.6,0.6],"memory":0.5,"potential":0.5,"phase":45,"anchors":8,"phaseTolerance":5,"resonanceLimit":0.1},
+      "expected": {"gap":0,"resonanceError":0.6,"coherence":0.4,"anchor":{"angle":45,"distance":0},"whiteNow":false,"phaseAligned":true,"spectrumAligned":false,"eligible":false}
+    },
+    {
+      "id": "wrapped-inclusive-tolerance",
+      "input": {"errors":[0.1,0.1,0.1,0.1,0.1],"memory":0,"potential":1,"phase":-1,"anchors":8,"phaseTolerance":1,"resonanceLimit":0.1},
+      "expected": {"gap":1,"resonanceError":0.1,"coherence":0.9,"anchor":{"angle":0,"distance":1},"whiteNow":false,"phaseAligned":true,"spectrumAligned":true,"eligible":true}
+    },
+    {
+      "id": "one-channel-discrepancy",
+      "input": {"errors":[1,0,0,0,0],"memory":0,"potential":0,"phase":360,"anchors":1,"phaseTolerance":0,"resonanceLimit":0.44},
+      "expected": {"gap":0,"resonanceError":0.4472135954999579,"coherence":0.5527864045000421,"anchor":{"angle":0,"distance":0},"whiteNow":false,"phaseAligned":true,"spectrumAligned":false,"eligible":false}
+    }
+  ]
+}

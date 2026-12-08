@@ -14,18 +14,16 @@ const equalWeights: Spectrum = [1, 1, 1, 1, 1];
 const isUnit = (value: number) => Number.isFinite(value) && value >= 0 && value <= 1;
 
 export function spectralRms(errors: Spectrum, weights = equalWeights) {
-  if (errors.length !== 5 || weights.length !== 5 || !errors.every(isUnit)
-      || !weights.every((weight) => Number.isFinite(weight) && weight >= 0)) {
+  if (errors.length !== 5 || weights.length !== 5 || !Array.from(errors).every(isUnit)
+      || !Array.from(weights).every((weight) => Number.isFinite(weight) && weight >= 0)) {
     throw new RangeError("Five unit errors and five finite, nonnegative weights are required.");
   }
   // Rescaling does not change the RMS and avoids overflow from large weights.
   const largest = Math.max(...weights);
   if (!largest) throw new RangeError("At least one weight must be positive.");
   const scaled = weights.map((weight) => weight / largest);
-  return Math.sqrt(
-    scaled.reduce((sum, weight, index) => sum + weight * errors[index] ** 2, 0)
-      / scaled.reduce((sum, weight) => sum + weight, 0),
-  );
+  const norm = Math.hypot(...scaled.map((weight, index) => Math.sqrt(weight) * errors[index]));
+  return norm / Math.sqrt(scaled.reduce((sum, weight) => sum + weight, 0));
 }
 
 export function nearestPhaseAnchor(phase: number, count: number) {
@@ -55,7 +53,7 @@ export function assessCandidate(candidate: Candidate) {
     gap,
     resonanceError,
     coherence: 1 - resonanceError,
-    whiteNow: resonanceError === 0,
+    whiteNow: errors.every((error) => error === 0),
     anchor,
     phaseAligned,
     spectrumAligned,

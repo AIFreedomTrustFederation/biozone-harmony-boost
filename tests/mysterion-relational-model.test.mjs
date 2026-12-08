@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { readFileSync } from "node:fs";
 import { assessCandidate, nearestPhaseAnchor, spectralRms } from "../src/features/mysterion/visuals/relational-model.ts";
 
 const candidate = {
@@ -73,5 +74,39 @@ test("unit-domain boundaries are exact and increasing any positive-weight channe
     high[channel] = .75;
     assert.ok(spectralRms(high) > spectralRms(low));
     assert.deepEqual(assessCandidate({ ...candidate, errors: high }), assessCandidate({ ...candidate, errors: high }));
+  }
+});
+
+test("a nonzero representable tiny discrepancy is not the White ideal", () => {
+  const tiny = [1e-200, 0, 0, 0, 0];
+  const result = assessCandidate({ ...candidate, errors: tiny });
+  assert.ok(result.resonanceError > 0);
+  assert.ok(Math.abs(result.resonanceError / (1e-200 / Math.sqrt(5)) - 1) < 1e-12);
+  assert.equal(result.whiteNow, false);
+});
+
+test("a sparse runtime array is not a valid five-channel input", () => {
+  const sparse = Array(5);
+  sparse[0] = 1;
+  assert.throws(() => spectralRms(sparse), RangeError);
+  assert.throws(() => spectralRms(candidate.errors, sparse), RangeError);
+});
+
+test("Circleunchain v0.1 portable vectors exercise the production lesson kernel", () => {
+  const fixture = JSON.parse(readFileSync(new URL(
+    "../docs/circleunchain/math-v0.1.vectors.json", import.meta.url,
+  ), "utf8"));
+  assert.equal(fixture.profile, "circleunchain.math.educational.v0.1");
+  for (const { id, input, expected } of fixture.vectors) {
+    const result = assessCandidate(input);
+    for (const field of ["gap", "resonanceError", "coherence", "phaseAligned", "spectrumAligned", "whiteNow", "eligible"]) {
+      if (typeof expected[field] === "number") {
+        assert.ok(Math.abs(result[field] - expected[field]) <= fixture.numericAbsoluteTolerance, `${id}: ${field}`);
+      } else {
+        assert.equal(result[field], expected[field], `${id}: ${field}`);
+      }
+    }
+    near(result.anchor.angle, expected.anchor.angle);
+    near(result.anchor.distance, expected.anchor.distance);
   }
 });

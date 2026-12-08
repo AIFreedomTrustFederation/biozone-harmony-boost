@@ -32,3 +32,7 @@ The Eternal Now lesson brings the two kinds of Now, the symbolic color lattice, 
 The examples intentionally separate local balance, zero model error, and eligibility. No dynamics or convergence proof is implied. Cross-links lead to the combined lab while the existing isolated oscillator and torus demos remain available.
 
 The [versioned bibliography](mysterion-bibliography-v1.md) distinguishes Federation research provenance from external scientific sources. The original five channel names are retained; they are not operational measurements in this lab.
+
+## Circleunchain integration review
+
+The [Federation Decision Record](decisions/FDR-CIRCLEUNCHAIN-0001.md) and [Circleunchain Standard v0.1 review candidate](circleunchain/standard-v0.1.md) keep the implemented educational kernel distinct from a proposed authenticated integration. The portable vectors run through the same math as the lessons; no API, wallet, capability, authority, or deployment settings were added.
