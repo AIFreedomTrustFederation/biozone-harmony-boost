@@ -69,3 +69,31 @@ The Living Spectrum, Green Zone, Eternal Breath, awakening of imagination, parad
 Repository application (proposed): Map regenerative relationships to authenticated consent, revocation, relational receipts and reconciliation; preserve existing Biozoe monetary state machine, independent acceptance and publication hold for PR #29. Proof of Resonance remains research until demonstrated.
 
 Before implementation, inspect existing contracts and reuse their owners; distinguish proposed, adopted, implemented, verified and operational states. Do not create duplicate engines, fake operational evidence, or bypass independent acceptance or protected integration. Reconcile references to the reviewed canonical version before adoption.
+
+## V43 human-approval reconciliation (documentation only)
+
+Status: 2026-12-08 reconciliation against ledger #82 and live PR head 04ab8715eed0d4ed0908f0315c4a6f95ce0d5221. Documentation only: this adds the classification below and changes no code, behavior, permissions, rulesets, required checks, release hold, consent, privacy, attribution, licensing or opt-out. The PR stays a draft and is not merged. No production activation or independent acceptance is claimed.
+
+### Findings (policy instances)
+
+| File:lines | Gate / finding | Class | Disposition |
+|---|---|---|---|
+| `FEDERATION.md:69` | Preserve the existing Biozoe monetary state machine, independent acceptance and the publication hold for PR #29; Proof of Resonance remains research until demonstrated. | A2/A3 | Retained. Publication hold and monetary-state-machine boundary preserved. |
+| `README.md:111` | Deployment quality gate runs install, test, lint, typecheck and build in the same job in order; lint/typecheck failure prevents the Pages artifact and dependent deploy job. | A0/A1 | Retained. Automated quality gate; no substantive human authorization. |
+| `src/components/DashboardSection.tsx:14` | Governance-review UI prompt: define who can approve releases, stewardship criteria and public status changes. | A0 | Retained. Product/UI copy asking for a governance decision, not an approval gate in code. |
+
+Class key: A0 routine engineering, automated verification sufficient; A1 routine engineering with review/tests but no substantive human authorization; A2 sensitive, requiring explicit standing authorization, independent verification and predefined limits; A3 sovereign, covering constitutional change, new financial authority, expanded agent privileges, private-information disclosure without consent, destructive canonical operations and binding legal commitments.
+
+### Scope
+
+1 file with approval-language hits; 3 policy/consistency instances classified. Human-approval mentions outside the policy files are prose, creative, UI or data-schema notes, not approval gates. The full machine-readable inventory (506 lines / 306 files) is in the V43 scratch ledger; this section records the policy instances that govern the repository.
+
+### Preserved
+
+- Publication hold for PR #29, Biozoe monetary state machine, consent/revocation and attribution/licensing unchanged.
+- No production publish or release action performed.
+
+### Non-claims
+
+- No merge, no deploy, no production change, no ruleset or required-check change, and no independent acceptance.
+- This commit is documentation-only; it does not enact runtime policy, grant authority or publish/deploy anything.
