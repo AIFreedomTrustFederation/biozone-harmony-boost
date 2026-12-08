@@ -18,12 +18,14 @@ export function spectralRms(errors: Spectrum, weights = equalWeights) {
       || !Array.from(weights).every((weight) => Number.isFinite(weight) && weight >= 0)) {
     throw new RangeError("Five unit errors and five finite, nonnegative weights are required.");
   }
-  // Rescaling does not change the RMS and avoids overflow from large weights.
+  // Root before rescaling: scaling the raw weights first can underflow even
+  // when the final weighted RMS is representable.
   const largest = Math.max(...weights);
   if (!largest) throw new RangeError("At least one weight must be positive.");
-  const scaled = weights.map((weight) => weight / largest);
-  const norm = Math.hypot(...scaled.map((weight, index) => Math.sqrt(weight) * errors[index]));
-  return norm / Math.sqrt(scaled.reduce((sum, weight) => sum + weight, 0));
+  const rootMax = Math.sqrt(largest);
+  const roots = weights.map((weight) => Math.sqrt(weight) / rootMax);
+  const norm = Math.hypot(...roots.map((root, index) => root * errors[index]));
+  return Math.min(1, norm / Math.hypot(...roots));
 }
 
 export function nearestPhaseAnchor(phase: number, count: number) {

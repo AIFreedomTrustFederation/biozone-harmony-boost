@@ -110,3 +110,14 @@ test("Circleunchain v0.1 portable vectors exercise the production lesson kernel"
     near(result.anchor.distance, expected.anchor.distance);
   }
 });
+
+test("finite extreme weights keep representable results and respect the unit bound", () => {
+  const lo = Number.MIN_VALUE;
+  const hi = Number.MAX_VALUE;
+  const result = spectralRms([1, 0, 0, 0, 0], [lo, hi, 0, 0, 0]);
+  assert.equal(result, Math.sqrt(lo) / Math.sqrt(hi));
+  assert.ok(result > 0);
+  for (const weights of [[1, 12, 3, 4, 5], [lo, hi, lo, 1, hi], [5, 3, 4, 2, 1]]) {
+    assert.equal(spectralRms([1, 1, 1, 1, 1], weights), 1);
+  }
+});
