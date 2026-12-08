@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
 import { createRequire } from 'node:module';
+import { mysterionStaticRoutes } from '../src/features/mysterion/static-routes.ts';
 const require = createRequire(import.meta.url);
 const ts = require('typescript');
 
@@ -28,6 +29,7 @@ function loadViteConfig(githubPages) {
       if (name === 'vite') return { defineConfig: (value) => value };
       if (name === '@vitejs/plugin-react-swc') return { __esModule: true, default: () => ({}) };
       if (name === 'path') return require('node:path');
+      if (name === './src/features/mysterion/static-routes') return { mysterionStaticRoutes };
       throw new Error('Unexpected Vite config import: ' + name);
     },
   }, { filename: 'vite.config.ts' });

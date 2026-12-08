@@ -2,6 +2,7 @@
 import React from "react";
 import { Leaf, ExternalLink } from "lucide-react";
 import { Link } from "react-router-dom";
+import { MYSTERION_ROOT } from "@/features/mysterion/routes";
 
 const Footer = () => {
   const flightPaperUrl = "https://aifreedomtrustfederation.github.io/AI-Freedom-Trust/docs/aetherion-flight-paper-post-quantum-sovereign-network.md";
@@ -43,6 +44,7 @@ const Footer = () => {
             <ul className="space-y-2 text-forest-200/80 text-sm">
               <li><a href={sourceRepoUrl} target="_blank" rel="noopener noreferrer" className="hover:text-white">Website Source</a></li>
               <li><a href={protocolRepoUrl} target="_blank" rel="noopener noreferrer" className="hover:text-white">Protocol Research</a></li>
+              <li><Link to={MYSTERION_ROOT} className="hover:text-white">Mysterion: Living Knowledge</Link></li>
               <li><Link to="/api" className="hover:text-white">API Research</Link></li>
               <li><Link to="/wallet" className="hover:text-white">Participation Concept</Link></li>
               <li>
