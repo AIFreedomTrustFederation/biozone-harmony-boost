@@ -7,6 +7,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { Loader2 } from "lucide-react";
 import { MYSTERION_ROOT } from "./features/mysterion/routes";
+import UpdatePrompt from "./components/UpdatePrompt";
 
 // Lazy load pages
 const Index = lazy(() => import("./pages/Index"));
@@ -34,6 +35,7 @@ const App = () => (
     <TooltipProvider>
       <Toaster />
       <Sonner />
+      <UpdatePrompt />
       <BrowserRouter basename={import.meta.env.BASE_URL}>
         <Suspense fallback={<PageLoader />}>
           <Routes>

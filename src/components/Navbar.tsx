@@ -4,6 +4,7 @@ import { NavigationMenu, NavigationMenuContent, NavigationMenuItem, NavigationMe
 import { Leaf, ExternalLink } from "lucide-react";
 import { Link } from "react-router-dom";
 import { MYSTERION_ROOT } from "@/features/mysterion/routes";
+import InstallBiozoe from "@/components/InstallBiozoe";
 
 const Navbar = () => {
   const flightPaperUrl = "https://aifreedomtrustfederation.github.io/AI-Freedom-Trust/docs/aetherion-flight-paper-post-quantum-sovereign-network.md";
@@ -139,6 +140,7 @@ const Navbar = () => {
         </NavigationMenu>
         
         <div className="ml-auto flex shrink-0 items-center gap-2">
+          <InstallBiozoe />
           <Button variant="ghost" size="sm" className="hidden sm:inline-flex" asChild>
             <a href={federationRootUrl} target="_blank" rel="noopener noreferrer">Federation Root</a>
           </Button>
