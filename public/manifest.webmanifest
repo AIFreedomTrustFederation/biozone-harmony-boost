@@ -1,0 +1,36 @@
+{
+  "id": "biozoe",
+  "name": "Biozoe · Circleunchain",
+  "short_name": "Biozoe",
+  "description": "Biozoe and Circleunchain from the AI Freedom Trust Federation: Mysterion living knowledge and research toward a living economy. Coin and wallet pages are concept previews, not live money.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#04140D",
+  "theme_color": "#0E3B29",
+  "categories": ["education", "lifestyle"],
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Mysterion: Living Knowledge",
+      "short_name": "Living Knowledge",
+      "url": "./mysterion",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Biozoe Coins (concept preview)",
+      "short_name": "Coins preview",
+      "url": "./tokenomics",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
