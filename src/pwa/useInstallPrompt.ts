@@ -25,15 +25,13 @@ function detectManualRoute(): InstallRoute {
 }
 
 export function useInstallPrompt() {
-  const [deferred, setDeferred] = useState<BeforeInstallPromptEvent | null>(null);
-  const [installed, setInstalled] = useState(false);
-  const [manualRoute, setManualRoute] = useState<InstallRoute>("none");
   const enabled = typeof window !== "undefined" && installEnabledFor(window.location.hostname);
+  const [deferred, setDeferred] = useState<BeforeInstallPromptEvent | null>(null);
+  const [installed, setInstalled] = useState(() => enabled && isStandalone());
+  const [manualRoute] = useState<InstallRoute>(() => (enabled ? detectManualRoute() : "none"));
 
   useEffect(() => {
     if (!enabled) return;
-    setInstalled(isStandalone());
-    setManualRoute(detectManualRoute());
 
     const onPrompt = (event: Event) => {
       event.preventDefault();
