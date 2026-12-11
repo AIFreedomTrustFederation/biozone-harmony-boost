@@ -47,7 +47,7 @@ test('default development port remains 8080', () => {
   assert.equal(loadViteConfig(false).server.port, 8080);
 });
 
-test('GitHub Pages build base remains unchanged', () => {
+test('builds serve from the root of biozoe.aifreedomtrust.com', () => {
   assert.equal(loadViteConfig(false).base, '/');
-  assert.equal(loadViteConfig(true).base, '/biozone-harmony-boost/');
+  assert.equal(loadViteConfig(true).base, '/');
 });

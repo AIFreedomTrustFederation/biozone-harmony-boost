@@ -6,7 +6,8 @@ import { stampServiceWorker } from "./src/pwa/stamp-service-worker";
 
 // https://vitejs.dev/config/
 export default defineConfig(() => ({
-  base: process.env.GITHUB_PAGES === "true" ? "/biozone-harmony-boost/" : "/",
+  // Served from the root of biozoe.aifreedomtrust.com (GitHub Pages custom domain).
+  base: "/",
   server: {
     host: "127.0.0.1",
     port: 8080,
