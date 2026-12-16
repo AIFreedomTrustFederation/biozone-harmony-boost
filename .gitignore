@@ -34,3 +34,7 @@ reports/
 var/events/
 yarn-debug.log*
 yarn-error.log*
+
+# npm is the package manager (package-lock.json); keep Bun lockfiles out.
+bun.lockb
+bun.lock
