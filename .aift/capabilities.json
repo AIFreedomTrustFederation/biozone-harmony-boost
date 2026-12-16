@@ -1,6 +1,6 @@
 {
   "repo": "biozone-harmony-boost",
-  "path": "/data/data/com.termux/files/home/AIFT/biozone-harmony-boost",
+  "path": "${AIFT_WORKSPACE}/biozone-harmony-boost",
   "capabilities": [
     {
       "name": "status",
