@@ -60,7 +60,7 @@ export const topics: readonly Topic[] = [
         title: "Distant events do not share one observer-independent now",
         text: "In special relativity, observers in different inertial frames can disagree about whether two spacelike-separated events happen at the same time. They do not disagree about the order of events that can be linked by a causal signal. This distinction concerns how events are timed, not the spiritual meaning of being present.",
         sources: [
-          { label: "Einstein (1905), On the Electrodynamics of Moving Bodies, §1", url: "https://sites.pitt.edu/~jdnorton/teaching/Einstein_graduate/pdfs/Einstein_STR_1905_English_reset.pdf#page=2" },
+          { label: "Einstein (1905), On the Electrodynamics of Moving Bodies, §§1–2", url: "https://sites.pitt.edu/~jdnorton/teaching/Einstein_graduate/pdfs/Einstein_STR_1905_English_reset.pdf#page=2" },
           { label: "OpenStax, Relativity of Simultaneity", url: "https://openstax.org/books/university-physics-volume-3/pages/5-2-relativity-of-simultaneity" },
         ],
       },
