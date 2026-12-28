@@ -1,0 +1,177 @@
+{
+  "purpose": "Locally bundled Biozoe typography replacing fonts.googleapis.com (issue #35).",
+  "families": [
+    {
+      "family": "Inter",
+      "npm": "@fontsource-variable/inter@6.0.1",
+      "tarball": "https://registry.npmjs.org/@fontsource-variable/inter/-/inter-6.0.1.tgz",
+      "integrity": "sha512-VFakf7imBMTVCdtuReS2pq/Bg7oD+aN6iEl50LgA9Xtw8+IiI94JDRfTNhzbtSrOB5a30GddSB0xLOxqvaa8Hw==",
+      "license": "OFL-1.1",
+      "licenseFile": "public/fonts/LICENSE-Inter.txt",
+      "upstream": "https://github.com/rsms/inter"
+    },
+    {
+      "family": "Montserrat",
+      "npm": "@fontsource-variable/montserrat@6.0.1",
+      "tarball": "https://registry.npmjs.org/@fontsource-variable/montserrat/-/montserrat-6.0.1.tgz",
+      "integrity": "sha512-akmhBsOKtCCDymafie5TD0MbdAFcZme6MmHVOoOcYZmZX3T3md3hK7ZMoRsN27oY0I92//jSk8a/179yP99cNw==",
+      "license": "OFL-1.1",
+      "licenseFile": "public/fonts/LICENSE-Montserrat.txt",
+      "upstream": "https://github.com/JulietaUla/Montserrat"
+    },
+    {
+      "family": "Roboto Slab",
+      "npm": "@fontsource-variable/roboto-slab@6.0.1",
+      "tarball": "https://registry.npmjs.org/@fontsource-variable/roboto-slab/-/roboto-slab-6.0.1.tgz",
+      "integrity": "sha512-uVlxE34m25rYxhsY9OjSwU/J3ZhkCeGSzXC1fIbSMglN6rFzWCoX7HX4q/YSwdRc+gZp+HpkzNaAqFRUNNM+DQ==",
+      "license": "Apache-2.0",
+      "licenseFile": "public/fonts/LICENSE-RobotoSlab.txt",
+      "upstream": "https://github.com/googlefonts/robotoslab"
+    }
+  ],
+  "subsets": [
+    "cyrillic-ext",
+    "cyrillic",
+    "greek-ext",
+    "greek",
+    "vietnamese",
+    "latin-ext",
+    "latin"
+  ],
+  "axis": "wght (variable), normal style only, as before",
+  "files": [
+    {
+      "file": "inter-cyrillic-ext-wght-normal.woff2",
+      "family": "Inter",
+      "subset": "cyrillic-ext",
+      "bytes": 25008,
+      "sha256": "72df9828b1f4f9188360171a63a4d799c4bbb90c9bb4aa0783ec0f639f48a578"
+    },
+    {
+      "file": "inter-cyrillic-wght-normal.woff2",
+      "family": "Inter",
+      "subset": "cyrillic",
+      "bytes": 18084,
+      "sha256": "0d5174e53fd0f68a521bda9803aaf8a0ad223f3093c2c7a7fc3c9e261b2f47e9"
+    },
+    {
+      "file": "inter-greek-ext-wght-normal.woff2",
+      "family": "Inter",
+      "subset": "greek-ext",
+      "bytes": 10532,
+      "sha256": "c6fe6df2ee08bcd8c79e2c50db965f03dcf12a63a49233402a2a8a6bdfce4f57"
+    },
+    {
+      "file": "inter-greek-wght-normal.woff2",
+      "family": "Inter",
+      "subset": "greek",
+      "bytes": 18308,
+      "sha256": "82e58a8dd5ed367f44a68d569ca5b1dbf8829881a6f2caf945961eedd59213c1"
+    },
+    {
+      "file": "inter-latin-ext-wght-normal.woff2",
+      "family": "Inter",
+      "subset": "latin-ext",
+      "bytes": 81768,
+      "sha256": "94a98d06adb9dec204fdd3e93b5f4358959297d6757c6643a48b780ee71ffe4b"
+    },
+    {
+      "file": "inter-latin-wght-normal.woff2",
+      "family": "Inter",
+      "subset": "latin",
+      "bytes": 49084,
+      "sha256": "547e20084dd8c790810ed9d511253308763e1843eaf701fcb2119e6f317074fc"
+    },
+    {
+      "file": "inter-vietnamese-wght-normal.woff2",
+      "family": "Inter",
+      "subset": "vietnamese",
+      "bytes": 9448,
+      "sha256": "30f0e4a1589dde4efc4c4390fe565652b4013a9ee21fff28459ac572955e0262"
+    },
+    {
+      "file": "montserrat-cyrillic-ext-wght-normal.woff2",
+      "family": "Montserrat",
+      "subset": "cyrillic-ext",
+      "bytes": 25696,
+      "sha256": "4540c5ef4cbbc5a096effd2d7a239741c0f8d1fe56afea1d060db861cd63a5f8"
+    },
+    {
+      "file": "montserrat-cyrillic-wght-normal.woff2",
+      "family": "Montserrat",
+      "subset": "cyrillic",
+      "bytes": 23076,
+      "sha256": "b15175b2dab142e126df5fa3737036797218aa2cd4bb017fd25700975dbfc779"
+    },
+    {
+      "file": "montserrat-latin-ext-wght-normal.woff2",
+      "family": "Montserrat",
+      "subset": "latin-ext",
+      "bytes": 67964,
+      "sha256": "ba9580ee1b75b10beaa8b503c6c098568a197a1c5091acc6769e9122c84411a2"
+    },
+    {
+      "file": "montserrat-latin-wght-normal.woff2",
+      "family": "Montserrat",
+      "subset": "latin",
+      "bytes": 40400,
+      "sha256": "defd0e9855688499a01d8e6f849c74715eeb9ccb014325eb9f0b4fb93afe936a"
+    },
+    {
+      "file": "montserrat-vietnamese-wght-normal.woff2",
+      "family": "Montserrat",
+      "subset": "vietnamese",
+      "bytes": 12520,
+      "sha256": "a947370920fd6ad03d102e6f7a73f85e677de465b04f631b1dc7636677e98aca"
+    },
+    {
+      "file": "roboto-slab-cyrillic-ext-wght-normal.woff2",
+      "family": "Roboto Slab",
+      "subset": "cyrillic-ext",
+      "bytes": 31604,
+      "sha256": "8a51fcc7082bf43925c39ffc1bfba2d77125fb75d20f60bc656ae13e170f4e92"
+    },
+    {
+      "file": "roboto-slab-cyrillic-wght-normal.woff2",
+      "family": "Roboto Slab",
+      "subset": "cyrillic",
+      "bytes": 20884,
+      "sha256": "8f787f9589a9c7a9403f7b18b0364fa16beab559bf7d661435c72e1ba8fd17e0"
+    },
+    {
+      "file": "roboto-slab-greek-ext-wght-normal.woff2",
+      "family": "Roboto Slab",
+      "subset": "greek-ext",
+      "bytes": 1596,
+      "sha256": "d37936cdb42f7e923062831970a975572cce007f2838864f8979fc6db9325936"
+    },
+    {
+      "file": "roboto-slab-greek-wght-normal.woff2",
+      "family": "Roboto Slab",
+      "subset": "greek",
+      "bytes": 14164,
+      "sha256": "85a2118905b6c846a3d7d2170cd5973cd58fcd011fae44a30e60b81361e6b020"
+    },
+    {
+      "file": "roboto-slab-latin-ext-wght-normal.woff2",
+      "family": "Roboto Slab",
+      "subset": "latin-ext",
+      "bytes": 20200,
+      "sha256": "2137b27af716add8e42eb3e08aa451e54042eb4f26f47385c8ea4839a7192681"
+    },
+    {
+      "file": "roboto-slab-latin-wght-normal.woff2",
+      "family": "Roboto Slab",
+      "subset": "latin",
+      "bytes": 35536,
+      "sha256": "eb6d7c29627ceb6dc9cb64ecac72b970d73780a320a4bfd5f2a4b83c8f4f8ea2"
+    },
+    {
+      "file": "roboto-slab-vietnamese-wght-normal.woff2",
+      "family": "Roboto Slab",
+      "subset": "vietnamese",
+      "bytes": 9740,
+      "sha256": "7f7f6ed487a845d413d1d391c1886ba06567c55c39095957e3af5d15abecf31d"
+    }
+  ]
+}
