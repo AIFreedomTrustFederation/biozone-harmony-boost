@@ -1,7 +1,8 @@
 /* Self-hosted Biozoe typography (issue #35). Generated from the pinned
    @fontsource-variable 6.0.1 packages listed in fonts.provenance.json.
-   Same families, subsets, unicode ranges and font-display as the former
-   Google Fonts stylesheet; no request leaves this origin. Licenses:
+   Same families, requested weights and font-display as the former Google
+   Fonts stylesheet; declared Unicode ranges differ, while existing source
+   character coverage is preserved. Runtime font requests stay same-origin. Licenses:
    /fonts/LICENSE-*.txt */
 
 /* Inter · cyrillic */

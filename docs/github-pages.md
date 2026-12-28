@@ -32,3 +32,17 @@ Federation map:
 ```text
 https://aifreedomtrustfederation.github.io/www.aifreedomtrust.com/pages.html
 ```
+
+### Read-only production acceptance
+
+Run the versioned operator checker after Pages reports a successful deployment:
+
+```sh
+python3 scripts/biozoe-production-check.py
+python3 -m unittest discover -s tests -p 'test_biozoe_production_checker.py'
+```
+
+The checker keeps entry-asset origin policy and first-party MIME checks separate.
+An external asset fails origin policy but is never fetched by the checker and
+cannot suppress checks of first-party scripts and styles. Browser, warm-cache
+offline and physical installation still require separate evidence.
